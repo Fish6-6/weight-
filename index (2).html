@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="zh-HK">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>如何正確減肥 — 科學·權威·實用</title>
+  <style>
+    :root {
+      --green-900: #1B5E3B;
+      --green-700: #2D8A5B;
+      --green-500: #4CAF7A;
+      --green-100: #E6F4EC;
+      --green-50: #F3FAF6;
+      --orange-700: #C85A20;
+      --orange-500: #E8773A;
+      --orange-100: #FBE8D9;
+      --orange-50: #FFF5ED;
+      --blue-800: #163E57;
+      --blue-600: #1E4D6B;
+      --blue-100: #DCE8F0;
+      --red-700: #C0392B;
+      --red-100: #F9DCD8;
+      --red-50: #FDF2F0;
+      --ink-900: #1A1A1A;
+      --ink-700: #3A3A3A;
+      --ink-500: #666666;
+      --ink-300: #A0A0A0;
+      --ink-100: #E0E0E0;
+      --paper: #FBF9F4;
+      --paper-warm: #F7F2E8;
+      --white: #FFFFFF;
+      --shadow-sm: 0 1px 3px rgba(0,0,0,0.06), 0 1px 2px rgba(0,0,0,0.04);
+      --shadow-md: 0 4px 12px rgba(0,0,0,0.08), 0 2px 4px rgba(0,0,0,0.04);
+      --shadow-lg: 0 12px 32px rgba(0,0,0,0.1), 0 4px 8px rgba(0,0,0,0.05);
+      --radius-sm: 6px;
+      --radius-md: 12px;
+      --radius-lg: 20px;
+      --radius-full: 9999px;
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', sans-serif;
+      background: var(--paper);
+      color: var(--ink-700);
+      line-height: 1.7;
+      font-size: 16px;
+    }
+    .container { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
+    nav {
+      position: sticky; top: 0; z-index: 100;
+      background: rgba(251, 249, 244, 0.85);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(0,0,0,0.06);
+    }
+    .nav-inner { display: flex; align-items: center; justify-content: space-between; height: 64px; }
+    .nav-logo { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 17px; color: var(--green-900); text-decoration: none; }
+    .nav-logo-mark { width: 32px; height: 32px; border-radius: var(--radius-full); background: var(--green-700); display: flex; align-items: center; justify-content: center; color: white; font-size: 16px; font-weight: 700; }
+    .nav-links { display: flex; gap: 4px; list-style: none; overflow-x: auto; }
+    .nav-links::-webkit-scrollbar { display: none; }
+    .nav-links a { display: block; padding: 8px 14px; font-size: 14px; color: var(--ink-500); text-decoration: none; border-radius: var(--radius-full); white-space: nowrap; transition: all 0.2s ease; }
+    .nav-links a:hover { color: var(--green-700); background: var(--green-50); }
+    .hero { padding: 80px 0 60px; position: relative; overflow: hidden; }
+    .hero::before { content: ''; position: absolute; top: -100px; right: -100px; width: 400px; height: 400px; background: radial-gradient(circle, var(--green-100) 0%, transparent 70%); border-radius: 50%; }
+    .hero::after { content: ''; position: absolute; bottom: -80px; left: -80px; width: 300px; height: 300px; background: radial-gradient(circle, var(--orange-100) 0%, transparent 70%); border-radius: 50%; }
+    .hero-inner { position: relative; z-index: 1; }
+    .hero-eyebrow { display: inline-flex; align-items: center; gap: 8px; padding: 6px 14px; background: var(--green-100); color: var(--green-700); border-radius: var(--radius-full); font-size: 13px; font-weight: 500; margin-bottom: 24px; }
+    .hero-eyebrow-dot { width: 6px; height: 6px; border-radius: 50%; background: var(--green-700); }
+    .hero h1 { font-size: clamp(36px, 5vw, 56px); font-weight: 900; line-height: 1.2; color: var(--ink-900); margin-bottom: 20px; }
+    .hero h1 span { color: var(--green-700); position: relative; }
+    .hero h1 span::after { content: ''; position: absolute; bottom: 4px; left: 0; right: 0; height: 8px; background: var(--green-100); z-index: -1; border-radius: 2px; }
+    .hero-subtitle { font-size: 18px; color: var(--ink-500); max-width: 640px; line-height: 1.8; margin-bottom: 40px; }
+    .hero-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; max-width: 680px; }
+    .hero-stat { background: var(--white); border: 1px solid var(--ink-100); border-radius: var(--radius-md); padding: 20px; box-shadow: var(--shadow-sm); }
+    .hero-stat-number { font-size: 28px; font-weight: 700; color: var(--green-700); line-height: 1; margin-bottom: 6px; }
+    .hero-stat-label { font-size: 13px; color: var(--ink-500); line-height: 1.4; }
+    section { padding: 72px 0; position: relative; }
+    .section-header { display: flex; align-items: flex-start; gap: 24px; margin-bottom: 48px; }
+    .section-number { flex-shrink: 0; width: 56px; height: 56px; border-radius: var(--radius-full); display: flex; align-items: center; justify-content: center; font-size: 22px; font-weight: 700; color: white; }
+    .section-number.green { background: var(--green-700); }
+    .section-number.orange { background: var(--orange-500); }
+    .section-number.blue { background: var(--blue-600); }
+    .section-number.red { background: var(--red-700); }
+    .section-title-group { flex: 1; padding-top: 4px; }
+    .section-eyebrow { font-size: 13px; font-weight: 500; text-transform: uppercase; letter-spacing: 1.5px; margin-bottom: 8px; }
+    .section-eyebrow.green { color: var(--green-700); }
+    .section-eyebrow.orange { color: var(--orange-700); }
+    .section-eyebrow.blue { color: var(--blue-600); }
+    .section-eyebrow.red { color: var(--red-700); }
+    .section-title { font-size: clamp(26px, 3.5vw, 36px); font-weight: 700; color: var(--ink-900); line-height: 1.3; margin-bottom: 8px; }
+    .section-desc { font-size: 16px; color: var(--ink-500); max-width: 600px; line-height: 1.7; }
+    .principle-section { background: var(--white); border-top: 1px solid var(--ink-100); border-bottom: 1px solid var(--ink-100); }
+    .principle-visual { background: var(--green-50); border: 1px solid var(--green-100); border-radius: var(--radius-lg); padding: 48px; margin-bottom: 40px; }
+    .principle-formula { text-align: center; font-size: clamp(24px, 3vw, 32px); font-weight: 700; color: var(--green-900); margin-bottom: 16px; }
+    .principle-formula .highlight { color: var(--orange-500); font-size: 1.2em; }
+    .principle-formula .op { margin: 0 16px; color: var(--ink-500); font-weight: 400; }
+    .principle-sub { text-align: center; color: var(--ink-500); font-size: 15px; }
+    .principle-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; }
+    .principle-card { background: var(--paper); border: 1px solid var(--ink-100); border-radius: var(--radius-md); padding: 28px; transition: all 0.25s ease; }
+    .principle-card:hover { box-shadow: var(--shadow-md); transform: translateY(-2px); }
+    .principle-card h3 { font-size: 17px; font-weight: 700; color: var(--ink-900); margin-bottom: 8px; }
+    .principle-card p { font-size: 14.5px; color: var(--ink-500); line-height: 1.7; }
+    .principle-card .big-num { font-size: 20px; font-weight: 700; color: var(--green-700); }
+    .diet-section { background: var(--paper-warm); }
+    .diet-rules { display: grid; gap: 20px; }
+    .diet-rule { display: grid; grid-template-columns: 48px 1fr; gap: 24px; background: var(--white); border: 1px solid var(--ink-100); border-radius: var(--radius-md); padding: 28px 32px; transition: all 0.25s ease; }
+    .diet-rule:hover { box-shadow: var(--shadow-md); }
+    .diet-rule-num { width: 48px; height: 48px; border-radius: var(--radius-full); background: var(--orange-500); color: white; display: flex; align-items: center; justify-content: center; font-size: 18px; font-weight: 700; flex-shrink: 0; }
+    .diet-rule-content h3 { font-size: 18px; font-weight: 700; color: var(--ink-900); margin-bottom: 8px; }
+    .diet-rule-content p { font-size: 15px; color: var(--ink-500); line-height: 1.75; }
+    .diet-rule-tip { display: inline-flex; align-items: center; gap: 6px; margin-top: 12px; padding: 6px 12px; background: var(--orange-50); color: var(--orange-700); border-radius: var(--radius-full); font-size: 13px; font-weight: 500; }
+    .protein-bar { margin-top: 36px; background: var(--white); border: 1px solid var(--orange-100); border-radius: var(--radius-lg); padding: 36px; }
+    .protein-bar h4 { font-size: 17px; font-weight: 700; color: var(--orange-700); margin-bottom: 16px; }
+    .protein-sources { display: flex; flex-wrap: wrap; gap: 10px; }
+    .protein-tag { padding: 8px 16px; background: var(--orange-50); border: 1px solid var(--orange-100); border-radius: var(--radius-full); font-size: 14px; color: var(--ink-700); font-weight: 500; }
+    .exercise-section { background: var(--white); border-top: 1px solid var(--ink-100); }
+    .exercise-columns { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; }
+    .exercise-card { background: var(--paper); border: 1px solid var(--ink-100); border-radius: var(--radius-lg); padding: 36px; position: relative; overflow: hidden; }
+    .exercise-card::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 4px; }
+    .exercise-card.cardio::before { background: var(--green-500); }
+    .exercise-card.strength::before { background: var(--orange-500); }
+    .exercise-card-badge { display: inline-flex; align-items: center; gap: 6px; padding: 4px 12px; border-radius: var(--radius-full); font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 20px; }
+    .cardio .exercise-card-badge { background: var(--green-100); color: var(--green-700); }
+    .strength .exercise-card-badge { background: var(--orange-100); color: var(--orange-700); }
+    .exercise-card h3 { font-size: 24px; font-weight: 700; color: var(--ink-900); margin-bottom: 20px; }
+    .exercise-stats { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 24px; }
+    .exercise-stat { text-align: center; padding: 16px; background: var(--white); border-radius: var(--radius-md); border: 1px solid var(--ink-100); }
+    .exercise-stat-val { font-size: 22px; font-weight: 700; margin-bottom: 4px; }
+    .cardio .exercise-stat-val { color: var(--green-700); }
+    .strength .exercise-stat-val { color: var(--orange-700); }
+    .exercise-stat-label { font-size: 12px; color: var(--ink-500); }
+    .exercise-card h4 { font-size: 14px; font-weight: 700; color: var(--ink-700); margin-bottom: 12px; text-transform: uppercase; letter-spacing: 0.5px; }
+    .exercise-list { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; }
+    .exercise-list li { padding: 6px 14px; background: var(--white); border: 1px solid var(--ink-100); border-radius: var(--radius-full); font-size: 13.5px; color: var(--ink-700); }
+    .exercise-note { margin-top: 32px; background: var(--blue-100); border-left: 4px solid var(--blue-600); border-radius: 0 var(--radius-md) var(--radius-md) 0; padding: 20px 24px; }
+    .exercise-note p { font-size: 14.5px; color: var(--blue-800); line-height: 1.7; }
+    .exercise-note strong { font-weight: 700; }
+    .myths-section { background: var(--red-50); }
+    .myths-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 20px; }
+    .myth-card { background: var(--white); border: 1px solid var(--red-100); border-radius: var(--radius-md); padding: 28px; transition: all 0.25s ease; position: relative; }
+    .myth-card:hover { box-shadow: var(--shadow-md); transform: translateY(-2px); }
+    .myth-num { position: absolute; top: -12px; left: 24px; width: 28px; height: 28px; background: var(--red-700); color: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 700; }
+    .myth-card h3 { font-size: 17px; font-weight: 700; color: var(--red-700); margin-bottom: 12px; margin-top: 4px; }
+    .myth-card h3::before { content: '✕ '; font-weight: 700; }
+    .myth-card p { font-size: 14.5px; color: var(--ink-500); line-height: 1.75; }
+    .myth-truth { margin-top: 14px; padding-top: 14px; border-top: 1px dashed var(--ink-100); }
+    .myth-truth-label { font-size: 12px; font-weight: 700; color: var(--green-700); text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 4px; }
+    .myth-truth-label::before { content: '✓ '; font-size: 14px; }
+    .myth-truth p { color: var(--ink-700); font-size: 14px; }
+    .lifestyle-section { background: var(--white); border-top: 1px solid var(--ink-100); }
+    .lifestyle-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px; }
+    .lifestyle-card { text-align: center; padding: 32px 24px; background: var(--paper); border: 1px solid var(--ink-100); border-radius: var(--radius-lg); transition: all 0.25s ease; }
+    .lifestyle-card:hover { box-shadow: var(--shadow-md); transform: translateY(-3px); }
+    .lifestyle-icon { width: 60px; height: 60px; margin: 0 auto 18px; border-radius: 16px; background: var(--green-100); display: flex; align-items: center; justify-content: center; font-size: 28px; }
+    .lifestyle-card:nth-child(2) .lifestyle-icon { background: #E0F0FF; }
+    .lifestyle-card:nth-child(3) .lifestyle-icon { background: #FFF0D6; }
+    .lifestyle-card:nth-child(4) .lifestyle-icon { background: #FFE0E0; }
+    .lifestyle-card:nth-child(5) .lifestyle-icon { background: #E8DFF5; }
+    .lifestyle-card h3 { font-size: 17px; font-weight: 700; color: var(--ink-900); margin-bottom: 8px; }
+    .lifestyle-card p { font-size: 14px; color: var(--ink-500); line-height: 1.7; }
+    .success-section { background: linear-gradient(135deg, var(--green-900) 0%, #246B47 100%); color: white; }
+    .success-section .section-eyebrow { color: var(--green-100); }
+    .success-section .section-title { color: white; }
+    .success-section .section-desc { color: rgba(255,255,255,0.75); }
+    .success-section .section-number { background: rgba(255,255,255,0.2); color: white; }
+    .success-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; margin-top: 40px; }
+    .success-card { background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.15); border-radius: var(--radius-lg); padding: 28px; transition: all 0.25s ease; }
+    .success-card:hover { background: rgba(255,255,255,0.12); transform: translateY(-2px); }
+    .success-card-num { width: 36px; height: 36px; border-radius: 50%; background: var(--green-500); display: flex; align-items: center; justify-content: center; font-size: 15px; font-weight: 700; margin-bottom: 16px; }
+    .success-card h3 { font-size: 17px; font-weight: 700; margin-bottom: 10px; color: white; }
+    .success-card p { font-size: 14.5px; color: rgba(255,255,255,0.75); line-height: 1.7; }
+    .success-big { margin-top: 48px; text-align: center; padding: 48px; background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.15); border-radius: var(--radius-lg); }
+    .success-big p { font-size: clamp(22px, 3vw, 32px); font-weight: 700; line-height: 1.5; color: white; }
+    .success-big .highlight { color: var(--orange-500); }
+    footer { background: var(--ink-900); color: var(--ink-300); padding: 48px 0; text-align: center; }
+    .footer-disclaimer { max-width: 640px; margin: 0 auto 24px; font-size: 13px; line-height: 1.7; color: var(--ink-500); }
+    .footer-copy { font-size: 13px; color: var(--ink-500); }
+    @media (max-width: 768px) {
+      .hero { padding: 48px 0 40px; }
+      .hero-stats { grid-template-columns: 1fr; max-width: 100%; }
+      section { padding: 56px 0; }
+      .section-header { flex-direction: column; gap: 16px; }
+      .section-number { width: 48px; height: 48px; font-size: 18px; }
+      .diet-rule { grid-template-columns: 40px 1fr; gap: 16px; padding: 24px; }
+      .diet-rule-num { width: 40px; height: 40px; font-size: 16px; }
+      .exercise-columns { grid-template-columns: 1fr; }
+      .principle-visual { padding: 32px 24px; }
+      .principle-formula { font-size: 20px; }
+      .principle-formula .op { margin: 0 8px; display: block; margin: 8px 0; }
+      .protein-bar { padding: 28px; }
+      .success-big { padding: 32px 24px; }
+      .nav-links { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <div class="container nav-inner">
+      <a href="#top" class="nav-logo">
+        <span class="nav-logo-mark">减</span>
+        <span>科學減脂指南</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#principle">基本原理</a></li>
+        <li><a href="#diet">飲食原則</a></li>
+        <li><a href="#exercise">運動計劃</a></li>
+        <li><a href="#myths">常見誤區</a></li>
+        <li><a href="#lifestyle">生活習慣</a></li>
+        <li><a href="#success">成功關鍵</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <header class="hero" id="top">
+    <div class="container hero-inner">
+      <div class="hero-eyebrow"><span class="hero-eyebrow-dot"></span>科學減脂 · 健康瘦身 · 長期維持</div>
+      <h1>如何<span>正確減肥</span><br>一份全面嘅科學指南</h1>
+      <p class="hero-subtitle">減肥唔係靠節食、唔係靠藥物，而係基於熱量平衡原理，透過合理飲食同規律運動，建立可以長期堅持嘅健康生活方式。</p>
+      <div class="hero-stats">
+        <div class="hero-stat"><div class="hero-stat-number">0.5–1kg</div><div class="hero-stat-label">每星期健康減脂速度</div></div>
+        <div class="hero-stat"><div class="hero-stat-number">500–1000</div><div class="hero-stat-label">每日熱量缺口（千卡）</div></div>
+        <div class="hero-stat"><div class="hero-stat-number">150–300</div><div class="hero-stat-label">每星期有氧運動分鐘</div></div>
+      </div>
+    </div>
+  </header>
+
+  <section class="principle-section" id="principle">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-number green">01</div>
+        <div class="section-title-group">
+          <div class="section-eyebrow green">THE BASICS</div>
+          <h2 class="section-title">減肥基本原理</h2>
+          <p class="section-desc">所有成功嘅減肥都建立喺同一個物理定律之上——熱量赤字。</p>
+        </div>
+      </div>
+      <div class="principle-visual">
+        <div class="principle-formula">消耗熱量 <span class="op">—</span> 攝入熱量 <span class="op">=</span> <span class="highlight">熱量赤字</span></div>
+        <p class="principle-sub">當每日消耗嘅熱量多過攝入嘅熱量，身體就會動用儲存嘅脂肪嚟補充能量</p>
+      </div>
+      <div class="principle-grid">
+        <div class="principle-card"><h3>科學減脂速度</h3><p>每星期減 <span class="big-num">0.5–1 公斤</span> 係最健康、最可持續嘅速度，對應每日能量缺口約 500–1000 千卡。</p></div>
+        <div class="principle-card"><h3>最低攝入底線</h3><p>女性每日攝入唔低於 <span class="big-num">1200 千卡</span>，男性唔低於 <span class="big-num">1500 千卡</span>。</p></div>
+        <div class="principle-card"><h3>溫和缺口嘅好處</h3><p>適度嘅能量赤字可以保護肌肉組織同代謝功能，避免體重反彈。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="diet-section" id="diet">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-number orange">02</div>
+        <div class="section-title-group">
+          <div class="section-eyebrow orange">NUTRITION FIRST</div>
+          <h2 class="section-title">飲食原則 — 減肥最關鍵嘅一環</h2>
+          <p class="section-desc">減肥七分靠飲食、三分靠運動。飲食控制唔係挨餓，而係聰明咁選擇食物。</p>
+        </div>
+      </div>
+      <div class="diet-rules">
+        <div class="diet-rule"><div class="diet-rule-num">1</div><div class="diet-rule-content"><h3>控制總能量攝入</h3><p>每日能量攝入平均降低 30%–50%，或者降低 500–1000 千卡。一開始可以從記錄飲食入手，逐步調整。</p><div class="diet-rule-tip">建議循序漸進，第一個星期先減 200–300 千卡</div></div></div>
+        <div class="diet-rule"><div class="diet-rule-num">2</div><div class="diet-rule-content"><h3>高蛋白策略</h3><p>每餐都要安排充足嘅蛋白質來源。蛋白質可以增強飽腹感，保住肌肉量，避免基礎代謝下滑。</p><div class="diet-rule-tip">每餐至少 20–30g 蛋白質，大致係一隻手掌大小嘅瘦肉</div></div></div>
+        <div class="diet-rule"><div class="diet-rule-num">3</div><div class="diet-rule-content"><h3>三餐規律，唔好節食斷餐</h3><p>跳過一餐會令你下一餐暴飲暴食，總攝入反而更高。規律進食可以穩定血糖同代謝。</p></div></div>
+        <div class="diet-rule"><div class="diet-rule-num">4</div><div class="diet-rule-content"><h3>多喝水，拒絕甜飲</h3><p>每日飲大約 2 升溫水。餐前飲一杯水可以增加飽腹感。拒絕奶茶、汽水等甜飲料。</p><div class="diet-rule-tip">可以用檸檬水、無糖茶替代白開水</div></div></div>
+        <div class="diet-rule"><div class="diet-rule-num">5</div><div class="diet-rule-content"><h3>晚餐清淡少量</h3><p>晚餐適當控制碳水，增加蔬菜同蛋白質。睡前 3 小時完成進食。但「清淡少量」唔等於唔吃晚飯。</p></div></div>
+        <div class="diet-rule"><div class="diet-rule-num">6</div><div class="diet-rule-content"><h3>多吃蔬菜水果同全穀物</h3><p>蔬菜水果熱量密度低、體積大，可以提供強烈飽腹感。全穀物比精製糧油更耐飽。</p></div></div>
+      </div>
+      <div class="protein-bar">
+        <h4>優質蛋白質來源推薦</h4>
+        <div class="protein-sources">
+          <span class="protein-tag">雞蛋</span><span class="protein-tag">雞胸肉</span><span class="protein-tag">瘦牛肉</span><span class="protein-tag">魚肉</span><span class="protein-tag">蝦仁</span><span class="protein-tag">豆腐</span><span class="protein-tag">豆漿</span><span class="protein-tag">低脂牛奶</span><span class="protein-tag">希臘乳酪</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="exercise-section" id="exercise">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-number blue">03</div>
+        <div class="section-title-group">
+          <div class="section-eyebrow blue">TRAINING PLAN</div>
+          <h2 class="section-title">運動計劃 — 有氧 + 力量雙管齊下</h2>
+          <p class="section-desc">有氧運動負責燃脂，力量訓練負責塑形同提升代謝。兩者結合，先可以瘦得健康。</p>
+        </div>
+      </div>
+      <div class="exercise-columns">
+        <div class="exercise-card cardio">
+          <div class="exercise-card-badge">有氧運動</div>
+          <h3>燃脂主力</h3>
+          <div class="exercise-stats">
+            <div class="exercise-stat"><div class="exercise-stat-val">150–300</div><div class="exercise-stat-label">每星期分鐘數</div></div>
+            <div class="exercise-stat"><div class="exercise-stat-val">5–7 日</div><div class="exercise-stat-label">每星期頻率</div></div>
+            <div class="exercise-stat"><div class="exercise-stat-val">30+ 分</div><div class="exercise-stat-label">每次持續時間</div></div>
+            <div class="exercise-stat"><div class="exercise-stat-val">中等</div><div class="exercise-stat-label">運動強度</div></div>
+          </div>
+          <h4>推薦運動</h4>
+          <ul class="exercise-list"><li>快走</li><li>慢跑</li><li>游泳</li><li>騎自行車</li><li>跳操</li><li>橢圓機</li></ul>
+          <p style="margin-top:20px;font-size:14px;color:var(--ink-500);"><strong style="color:var(--green-700);">快走性價比最高</strong>——對關節衝擊小、隨時可以做、容易堅持。</p>
+        </div>
+        <div class="exercise-card strength">
+          <div class="exercise-card-badge">力量訓練</div>
+          <h3>塑形提代謝</h3>
+          <div class="exercise-stats">
+            <div class="exercise-stat"><div class="exercise-stat-val">2–3 日</div><div class="exercise-stat-label">每星期頻率</div></div>
+            <div class="exercise-stat"><div class="exercise-stat-val">隔日</div><div class="exercise-stat-label">間隔安排</div></div>
+            <div class="exercise-stat"><div class="exercise-stat-val">10–20 分</div><div class="exercise-stat-label">每次時長</div></div>
+            <div class="exercise-stat"><div class="exercise-stat-val">自重/啞鈴</div><div class="exercise-stat-label">訓練方式</div></div>
+          </div>
+          <h4>推薦動作</h4>
+          <ul class="exercise-list"><li>深蹲</li><li>俯臥撐</li><li>仰臥起坐</li><li>平板支撐</li><li>啞鈴訓練</li><li>弓步蹲</li></ul>
+          <p style="margin-top:20px;font-size:14px;color:var(--ink-500);"><strong style="color:var(--orange-700);">肌肉量決定基礎代謝</strong>——肌肉越多，靜止狀態都會消耗更多熱量。</p>
+        </div>
+      </div>
+      <div class="exercise-note"><p><strong>運動三大原則：循序漸進、勞逸結合、長期堅持。</strong> 唔好一開始就做高強度突擊運動，容易造成損傷而且難以堅持。</p></div>
+    </div>
+  </section>
+
+  <section class="myths-section" id="myths">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-number red">04</div>
+        <div class="section-title-group">
+          <div class="section-eyebrow red">COMMON MYTHS</div>
+          <h2 class="section-title">常見減肥誤區 — 一定要避開</h2>
+          <p class="section-desc">好多人減肥失敗，唔係因為唔夠努力，而係用錯咗方法。</p>
+        </div>
+      </div>
+      <div class="myths-grid">
+        <div class="myth-card"><div class="myth-num">1</div><h3>唔吃晚飯瘦得快</h3><p>長期唔吃晚飯會導致夜間饑餓、基礎代謝下降、肌肉流失、胃腸功能紊亂。</p><div class="myth-truth"><div class="myth-truth-label">正確做法</div><p>晚餐可以吃，但要清淡適量，以蛋白質同蔬菜為主，睡前3小時完成進食。</p></div></div>
+        <div class="myth-card"><div class="myth-num">2</div><h3>只吃素唔吃肉</h3><p>素食唔一定低熱量，而且長期純素容易蛋白質不足，不利減脂仲可能營養不良。</p><div class="myth-truth"><div class="myth-truth-label">正確做法</div><p>葷素搭配，保證每餐有充足蛋白質。</p></div></div>
+        <div class="myth-card"><div class="myth-num">3</div><h3>極端節食 / 吃太少</h3><p>熱量攝入太低會令身體進入「省電模式」，基礎代謝率下降，一旦恢復飲食就迅速反彈。</p><div class="myth-truth"><div class="myth-truth-label">正確做法</div><p>保持溫和嘅熱量缺口（每日500–1000千卡），慢慢減先可以長期維持。</p></div></div>
+        <div class="myth-card"><div class="myth-num">4</div><h3>以為可以「練邊減邊」</h3><p>脂肪係全身性消耗，唔存在局部減脂。做仰臥起坐可以練腹肌，但減唔到肚腩脂肪。</p><div class="myth-truth"><div class="myth-truth-label">正確做法</div><p>全身有氧 + 飲食控制先可以減脂；力量訓練塑造局部線條。</p></div></div>
+        <div class="myth-card"><div class="myth-num">5</div><h3>過度依賴體重秤</h3><p>體重受水分、肌肉、食物殘渣影響好大，一日內波動2–3斤都好正常。</p><div class="myth-truth"><div class="myth-truth-label">正確做法</div><p>每星期固定一日稱一次，同時關注體脂率、腰圍、尺碼變化。</p></div></div>
+        <div class="myth-card"><div class="myth-num">6</div><h3>迷信減肥藥 / 排毒餐</h3><p>大部分減肥藥、排毒餐都只係短期效果，一停就反彈，仲可能損害肝腎功能。</p><div class="myth-truth"><div class="myth-truth-label">正確做法</div><p>唔好相信「輕鬆快速瘦身」產品。正規醫院營養科先係可靠渠道。</p></div></div>
+        <div class="myth-card" style="grid-column:1/-1;"><div class="myth-num">7</div><h3>完全唔吃碳水</h3><p>碳水係身體必需營養素，係大腦主要能量來源。完全戒碳水會導致頭暈、乏力、情緒波動。</p><div class="myth-truth"><div class="myth-truth-label">正確做法</div><p>選擇優質碳水（全穀物、雜糧、薯類），控制總量而唔係完全戒除。</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="lifestyle-section" id="lifestyle">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-number green">05</div>
+        <div class="section-title-group">
+          <div class="section-eyebrow green">DAILY HABITS</div>
+          <h2 class="section-title">生活習慣 — 決減肥成敗嘅細節</h2>
+          <p class="section-desc">減肥唔只係飲食同運動，日常生活入面嘅各種習慣都會影響體重。</p>
+        </div>
+      </div>
+      <div class="lifestyle-grid">
+        <div class="lifestyle-card"><div class="lifestyle-icon">😴</div><h3>充足睡眠</h3><p>睡眠不足會影響瘦素同饑餓素分泌，增加食慾。建議每日瞓7–9小時。</p></div>
+        <div class="lifestyle-card"><div class="lifestyle-icon">🚶</div><h3>減少久坐</h3><p>每坐一小時起身活動幾分鐘，日積月累可以消耗唔少額外熱量。</p></div>
+        <div class="lifestyle-card"><div class="lifestyle-icon">⏰</div><h3>規律作息</h3><p>定時進食、定時運動、定時睡眠，穩定身體生物鐘同新陳代謝節奏。</p></div>
+        <div class="lifestyle-card"><div class="lifestyle-icon">❤️</div><h3>管理壓力</h3><p>長期壓力大會導致皮質醇升高，促進腹部脂肪囤積，仲會令人暴飲暴食。</p></div>
+        <div class="lifestyle-card"><div class="lifestyle-icon">📈</div><h3>慢慢減重</h3><p>健康減肥係長期抗戰，唔好追求速成。養成習慣先可以長期維持。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="success-section" id="success">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-number">06</div>
+        <div class="section-title-group">
+          <div class="section-eyebrow">KEY TO SUCCESS</div>
+          <h2 class="section-title">減肥成功嘅關鍵</h2>
+          <p class="section-desc">點樣先算係「成功」嘅減肥？建立健康嘅生活方式，並且長期維持落去。</p>
+        </div>
+      </div>
+      <div class="success-grid">
+        <div class="success-card"><div class="success-card-num">1</div><h3>製造合理嘅熱量赤字</h3><p>溫和嘅缺口先係可持續嘅。每日500–1000千卡，每星期減0.5–1公斤。</p></div>
+        <div class="success-card"><div class="success-card-num">2</div><h3>飲食同運動雙管齊下</h3><p>淨係靠節食會流失肌肉；淨係靠運動進步太慢。兩者結合先係最高效。</p></div>
+        <div class="success-card"><div class="success-card-num">3</div><h3>養成可以長期堅持嘅習慣</h3><p>選擇你鍾意嘅方式，先可以堅持落去。短期節食幾狠都唔及長期習慣。</p></div>
+        <div class="success-card"><div class="success-card-num">4</div><h3>定期監測，但唔好每日糾結</h3><p>每星期稱一次體重、量一次腰圍，睇長期趨勢先有意義。</p></div>
+        <div class="success-card"><div class="success-card-num">5</div><h3>設定合理目標</h3><p>一個月減2–4公斤，三個月減6–12公斤，先係符合科學嘅預期。</p></div>
+        <div class="success-card"><div class="success-card-num">6</div><h3>平台期唔好氣餒</h3><p>遇到平台期好正常，適當調整飲食同運動計劃，身體就會繼續進步。</p></div>
+      </div>
+      <div class="success-big"><p>減肥唔係一場短跑，<br>而係一場 <span class="highlight">馬拉松</span>。<br>贏在終點，唔係贏在起點。</p></div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <p class="footer-disclaimer">免責聲明：本網站內容僅供參考，唔構成醫療建議。每個人嘅身體狀況唔同，減肥前建議諮詢醫生或註冊營養師。</p>
+      <p class="footer-copy">科學減脂指南 · 健康瘦身，從正確嘅認識開始</p>
+    </div>
+  </footer>
+
+  <script>
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) {
+          const navHeight = 64;
+          const targetPosition = target.getBoundingClientRect().top + window.pageYOffset - navHeight;
+          window.scrollTo({ top: targetPosition, behavior: 'smooth' });
+        }
+      });
+    });
+    const sections = document.querySelectorAll('section[id], header[id]');
+    const navLinks = document.querySelectorAll('.nav-links a');
+    function setActiveLink() {
+      let current = '';
+      sections.forEach(section => {
+        const sectionTop = section.offsetTop - 100;
+        if (window.pageYOffset >= sectionTop) current = section.getAttribute('id');
+      });
+      navLinks.forEach(link => {
+        link.style.color = '';
+        link.style.background = '';
+        if (link.getAttribute('href') === '#' + current) {
+          link.style.color = 'var(--green-700)';
+          link.style.background = 'var(--green-50)';
+        }
+      });
+    }
+    window.addEventListener('scroll', setActiveLink);
+    setActiveLink();
+  </script>
+</body>
+</html>
